@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#04020a] text-zinc-100 antialiased;
+    background:
+      linear-gradient(180deg, rgba(9, 2, 18, 0.96), rgba(2, 1, 7, 1) 42%, rgba(8, 3, 18, 0.98)),
+      #04020a;
+  }
+
+  ::selection {
+    @apply bg-neon-300 text-zinc-950;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow:
+      0 0 18px rgba(201, 157, 255, 0.62),
+      0 0 42px rgba(135, 72, 232, 0.38),
+      0 0 84px rgba(109, 47, 199, 0.22);
+  }
+
+  .neon-ring {
+    box-shadow:
+      0 0 0 1px rgba(201, 157, 255, 0.45),
+      0 0 28px rgba(169, 112, 255, 0.32),
+      inset 0 0 16px rgba(255, 255, 255, 0.08);
+  }
+
+  .metal-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(180deg, #ffffff 8%, #e8d7ff 32%, #b276ff 56%, #5e2aa0 100%);
+    filter: drop-shadow(0 0 18px rgba(201, 157, 255, 0.42));
+  }
+
+  .poster-panel {
+    background:
+      linear-gradient(135deg, rgba(255, 255, 255, 0.12), transparent 26%),
+      radial-gradient(circle at 22% 34%, rgba(201, 157, 255, 0.3), transparent 30%),
+      linear-gradient(160deg, rgba(45, 14, 87, 0.82), rgba(5, 2, 13, 0.94) 52%, rgba(1, 1, 6, 0.98));
+  }
+
+  .spotlight-lines {
+    background:
+      linear-gradient(105deg, transparent 4%, rgba(201, 157, 255, 0.18) 12%, transparent 21%),
+      linear-gradient(286deg, transparent 12%, rgba(135, 72, 232, 0.2) 22%, transparent 32%),
+      linear-gradient(180deg, transparent, rgba(4, 2, 10, 0.7));
+  }
+}
